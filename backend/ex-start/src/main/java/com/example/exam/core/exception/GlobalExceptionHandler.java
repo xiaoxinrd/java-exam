@@ -10,6 +10,6 @@ public class GlobalExceptionHandler {
 
     @ExceptionHandler(AuthException.class)
     public Result<?> authException(AuthException e) {
-        return Result.fail(e.getCode());
+        return Result.fail(e.getCode(), e.getMessage());
     }
 }

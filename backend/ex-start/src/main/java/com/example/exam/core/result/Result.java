@@ -41,4 +41,11 @@ public class Result<T> implements Serializable {
         r.setMsg(code.getMsg());
         return r;
     }
+
+    public static <T> Result<T> fail(ResultCode code, String msg) {
+        Result<T> r = new Result<>();
+        r.setCode(code.getCode());
+        r.setMsg(msg);
+        return r;
+    }
 }
